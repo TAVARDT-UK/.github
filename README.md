@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://ag.tavardt.com/uk/">
     <img src="https://ag.tavardt.com/img/tavardt-banner.png" alt="TAVARDT" width="1024" />
   </a>
@@ -36,6 +36,15 @@ This repository serves as the central technical distribution and documentation h
 * [PHP Server Vulnerability Hardening](https://ag.tavardt.com/uk/cybersecurity/php-vulnerability-fix-server/): Legacy codebase remediation, SQL injection resolution, and hardened FPM configurations.
 * [eMudhra & Digital Certificate Protection](https://ag.tavardt.com/uk/cybersecurity/emudhra-certificate-compromise/): Cryptographic key lifecycle audit, compromised token revocation, and certificate authority re-alignment.
 
+### Cloudflare Edge Architecture & Zero Trust
+* [Cloudflare Edge Engineering Hub](https://ag.tavardt.com/uk/cloudflare/): Complete edge security, global latency reduction, and web application firewall governance.
+* [Zero-Downtime DNS & WAF Migration](https://ag.tavardt.com/uk/cloudflare/dns-waf-migration/): Seamless BIND-parity nameserver transition, TLS 1.3 Full (Strict), custom OWASP WAF rules, and DNSSEC.
+* [Edge Cache & Tiered Cache Optimisation](https://ag.tavardt.com/uk/cloudflare/edge-cache-optimization/): Tiered Cache topology for >85% cache-hit ratio, R2 Cache Reserve, and sub-150ms TTFB.
+* [Zero Trust Access & Cloudflare Tunnels](https://ag.tavardt.com/uk/cloudflare/zero-trust-access/): Replacing legacy VPNs with Cloudflare Access, encrypted cloudflared tunnels, SSO/MFA, and device posture checks.
+* [Cloudflare Workers & Edge Computing](https://ag.tavardt.com/uk/cloudflare/workers-engineering/): Zero cold-start V8 Isolate microservices, dynamic Geo/ASN routing, Workers KV, D1, and Durable Objects.
+* [Server-Side GTM on Cloudflare Workers](https://ag.tavardt.com/uk/cloudflare/server-side-gtm/): 100% first-party tagging under apex subdomain, HTTPOnly cookies immune to ad-blockers, and Meta CAPI / Google Ads S2S.
+* [WordPress & LiteSpeed DDoS Shield](https://ag.tavardt.com/uk/cloudflare/wordpress-litespeed-ddos/): Origin IP masking, XML-RPC perimeter blocking, wp-login brute-force defence, and L7 HTTP Flood mitigation.
+
 ### Web Engineering & Cloud Architecture
 * [Bespoke Web Development](https://ag.tavardt.com/uk/web-design/web-development/): Zero-bloat, statically-rendered and edge-computed web applications engineered for sub-second execution.
 * [Responsive Engineering & Mobile Performance](https://ag.tavardt.com/uk/web-design/responsive-design/): Touch-optimised, fluid viewport interfaces built strictly to eliminate visual displacement and mobile latency.
@@ -43,6 +52,15 @@ This repository serves as the central technical distribution and documentation h
 * [Enterprise UX & UI Architecture](https://ag.tavardt.com/uk/web-design/ux-ui-design/): Conversion-centred ergonomic flows, accessible colour contrasts (WCAG 2.1 AA), and micro-interaction engineering.
 * [Content Strategy & Semantic Structuring](https://ag.tavardt.com/uk/web-design/content-strategy/): Deep domain taxonomy, structured technical narratives, and schema-compliant content architectures.
 * [Continuous Maintenance & Edge Support](https://ag.tavardt.com/uk/web-design/maintenance-support/): SLA-backed uptime monitoring, security patching, dependency upgrades, and performance telemetry.
+
+### Corporate WordPress Engineering & Security
+* [Corporate WordPress Engineering Hub](https://ag.tavardt.com/uk/wordpress/): Complete production architecture, security-first deployment, and high-availability tuning for WordPress platforms.
+* [WordPress Security Hardening & Edge WAF](https://ag.tavardt.com/uk/wordpress/security-hardening-waf/): Origin IP masking, XML-RPC termination, OWASP Core Rule Set tuning, and zero-trust wp-admin protection.
+* [Custom WordPress Development & Gutenberg](https://ag.tavardt.com/uk/wordpress/custom-development/): Clean PHP 8.3+ architecture and native Gutenberg blocks without heavy page builders for 95+ Core Web Vitals.
+* [WordPress Monthly Maintenance & 24/7 Support](https://ag.tavardt.com/uk/wordpress/monthly-maintenance-support/): Isolated staging updates prior to production, daily encrypted off-site backups, and SLA-backed monitoring.
+* [WordPress Cloud & Dedicated VPS Migration](https://ag.tavardt.com/uk/wordpress/cloud-vps-migration/): Zero-downtime migration to tuned NVMe Cloud VPS instances with Redis object caching and full DNS/email continuity.
+* [WordPress Speed Optimisation & LiteSpeed](https://ag.tavardt.com/uk/wordpress/speed-optimization-litespeed/): OpenLiteSpeed/LiteSpeed Cache + ESI configuration, QUIC/HTTP3, database cleanup, and sub-200ms TTFB.
+* [WordPress Hacked Site Recovery & Malware Removal](https://ag.tavardt.com/uk/wordpress/hacked-site-recovery/): Immediate forensic isolation, SHA-256 core/plugin verification, backdoor eradication, and Google Search Console blacklist removal.
 
 ### Paid Media & Acquisition Architecture
 * [Paid Media Audit & Consulting](https://ag.tavardt.com/uk/paid-media/audit-consulting/): Forensics audit of ad spend waste, bid mechanics, conversion leakage, and attribution models.
@@ -73,7 +91,12 @@ This repository serves as the central technical distribution and documentation h
 * [Telegram Operational Infrastructure](https://ag.tavardt.com/uk/super-intelligence/telegram/): Secure internal team notification conduits and real-time operational alerting bots.
 * [Instagram DM Conversational Workflows](https://ag.tavardt.com/uk/super-intelligence/instagram-dm/): Automated prospect intake, qualifying logic, and direct appointment scheduling.
 
+<<<<<<< HEAD
 ***
+=======
+
+---
+>>>>>>> 1ce93b8 (docs(readme): add Corporate WordPress Engineering services and regional links)
 
 ## 3. Proprietary Technical Diagnostic Tooling
 
@@ -118,7 +141,7 @@ All technical assets and deployments managed within the TAVARDT UK perimeter com
 * Corporate Portal: [https://ag.tavardt.com/uk/](https://ag.tavardt.com/uk/)
 * Technical Tools: [https://tools.tavardt.com/uk/](https://tools.tavardt.com/uk/)
 * Official Electronic Mail: [contact@tavardt.com](mailto:contact@tavardt.com)
-* Direct Client Intake: [Direct Contact with Sofia (WhatsApp)](https://wa.me/5584987721775?text=Hello%20Sofia,%20I%20am%20contacting%20you%20via%20the%20TAVARDT%20UK%20GitHub%20organisation%20regarding%20a%20technical%20inquiry.)
+* Direct Client Intake: [Direct Technical Consultation with Sofia (WhatsApp)](https://wa.me/5584987721775?text=Hello%20Sofia,%20I%20am%20contacting%20you%20via%20the%20TAVARDT%20UK%20GitHub%20organisation%20regarding%20a%20technical%20inquiry.)
 
 ***
 
