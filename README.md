@@ -140,4 +140,4 @@ All technical assets and deployments managed within the TAVARDT UK perimeter com
 
 ***
 
-© 2026 TAVARDT. All rights reserved.
+© 2027 TAVARDT. All rights reserved.
